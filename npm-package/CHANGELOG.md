@@ -1,5 +1,12 @@
 # Releases
 
+## [3.0.13](https://github.com/palasthotel/headless/compare/npm-v3.0.12...npm-v3.0.13) (2026-12-21)
+
+
+### 🔧 Dependencies
+
+* **deps-dev:** bump the npm group across 1 directory with 2 updates ([#299](https://github.com/palasthotel/headless/issues/299)) ([fddaf10](https://github.com/palasthotel/headless/commit/fddaf10089a4494620b589c8f26c7bd0e901e726))
+
 ## [3.0.12](https://github.com/palasthotel/headless/compare/npm-v3.0.11...npm-v3.0.12) (2026-12-07)
 
 
